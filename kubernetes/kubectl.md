@@ -36,7 +36,7 @@ brew install kubernetes-cli
 
 ### Multiple Config Files
 
-**On Windows (PowerShell**
+**On Windows (PowerShell)**
 ```powershell
 $env:KUBECONFIG = "$HOME/.kube/kube-config-1.yml;$HOME/.kube/kube-config-2.yml"
 ```
